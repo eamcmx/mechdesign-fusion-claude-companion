@@ -5,7 +5,7 @@ PartDrawings 1.0 (2026-11-12)
   ok   Run opens the dialog
 PartDrawings could not start:
 Traceback (most recent call last):
-  File "C:/Users/eamer/Documents/MechDesignFusionClaude/companion/prompt_tests/PartDrawings/PartDrawings.py", line 1637, in notify
+  File "<companion>/prompt_tests/PartDrawings/PartDrawings.py", line 1637, in notify
     raise RuntimeError('the build could not be queued')
 RuntimeError: the build could not be queued
 

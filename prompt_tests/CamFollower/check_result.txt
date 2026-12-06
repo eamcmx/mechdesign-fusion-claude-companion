@@ -7,7 +7,7 @@ CamFollower v1.0 (2026-11-11)
   ok   Run opens the dialog
 CamFollower v1.0 (2026-11-11) failed
 Traceback (most recent call last):
-  File "C:/Users/eamer/Documents/MechDesignFusionClaude/companion/prompt_tests/CamFollower/CamFollower.py", line 353, in notify
+  File "<companion>/prompt_tests/CamFollower/CamFollower.py", line 353, in notify
     raise RuntimeError('the build event could not be fired')
 RuntimeError: the build event could not be fired
 

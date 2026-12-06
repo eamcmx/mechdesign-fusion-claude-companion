@@ -5,7 +5,7 @@
 import importlib.util, os, sys
 import adsk.core, adsk.fusion
 
-COMP = r'C:\Users\eamer\Documents\MechDesignFusionClaude\companion'
+COMP = os.environ.get('MDFC_COMPANION') or os.path.join(os.path.expanduser('~'), 'Documents', 'MechDesignFusionClaude', 'companion')   # the clone; set MDFC_COMPANION if it is elsewhere
 sys.path.insert(0, os.path.join(COMP, 'common'))
 import companion_paths as CP                 # every lib/ folder on sys.path
 MACHINE = '__MACHINE__'

@@ -17,33 +17,33 @@ Built in 27 s.
 [StudyAssemblies 1.0 (2026-11-12)]
 StudyAssemblies failed:
 Traceback (most recent call last):
-  File "C:/Users/eamer/Documents/MechDesignFusionClaude/companion/prompt_tests/StudyAssemblies/StudyAssemblies.py", line 807, in notify
+  File "<companion>/prompt_tests/StudyAssemblies/StudyAssemblies.py", line 807, in notify
     ui.messageBox(build(key))
                   ~~~~~^^^^^
-  File "C:\Users/eamer/Documents/MechDesignFusionClaude/companion/tools\fusion_check.py", line 72, in build
+  File "<companion>/tools\fusion_check.py", line 72, in build
     r = built(*a, **k)
-  File "C:/Users/eamer/Documents/MechDesignFusionClaude/companion/prompt_tests/StudyAssemblies/StudyAssemblies.py", line 690, in build
+  File "<companion>/prompt_tests/StudyAssemblies/StudyAssemblies.py", line 690, in build
     machine_msg, setter = rsm.machine(MACHINE[a])
                           ~~~~~~~~~~~^^^^^^^^^^^^
-  File "C:\Users\eamer\Documents\MechDesignFusionClaude\companion\design_office\RangeSweep\RangeSweep.py", line 92, in machine
+  File "<companion>\design_office\RangeSweep\RangeSweep.py", line 92, in machine
     msg = m.build('bag' if key == 'bag0' else key)
-  File "C:\Users\eamer\Documents\MechDesignFusionClaude\companion\projects\palletizer\PalletizerDetail\PalletizerDetail.py", line 477, in build
+  File "<companion>\projects\palletizer\PalletizerDetail\PalletizerDetail.py", line 477, in build
     mod, msg = {'robot': build_robot, 'bag': lambda: build_bag(weld), 'unit': build_unit,
                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
                 'vacuum': build_vacuum}[key]()
                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
-  File "C:\Users\eamer\Documents\MechDesignFusionClaude\companion\projects\palletizer\PalletizerDetail\PalletizerDetail.py", line 477, in <lambda>
+  File "<companion>\projects\palletizer\PalletizerDetail\PalletizerDetail.py", line 477, in <lambda>
     mod, msg = {'robot': build_robot, 'bag': lambda: build_bag(weld), 'unit': build_unit,
                                                      ~~~~~~~~~^^^^^^
-  File "C:\Users\eamer\Documents\MechDesignFusionClaude\companion\projects\palletizer\PalletizerDetail\PalletizerDetail.py", line 244, in build_bag
+  File "<companion>\projects\palletizer\PalletizerDetail\PalletizerDetail.py", line 244, in build_bag
     msg = SP.build()
-  File "C:\Users\eamer\Documents\MechDesignFusionClaude\companion\design_office\StandardParts\StandardParts.py", line 158, in build
+  File "<companion>\design_office\StandardParts\StandardParts.py", line 158, in build
     g.build()
     ~~~~~~~^^
-  File "C:\Users\eamer\Documents\MechDesignFusionClaude\companion\projects\palletizer\BagGripper\BagGripper.py", line 377, in build
+  File "<companion>\projects\palletizer\BagGripper\BagGripper.py", line 377, in build
     app.documents.add(adsk.core.DocumentTypes.FusionDesignDocumentType)
     ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\Users/eamer/AppData/Local/Autodesk/webdeploy/production/39e8a3d5e919c70b05ef3ebfe9c6bfc8d9ee001e/Api/Python/packages\adsk\core.py", line 13946, in add
+  File "%LOCALAPPDATA%/Autodesk/webdeploy/production/39e8a3d5e919c70b05ef3ebfe9c6bfc8d9ee001e/Api/Python/packages\adsk\core.py", line 13946, in add
     return _core.Documents_add(self, *args)
            ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
 RuntimeError: 2 : InternalValidationError : doc

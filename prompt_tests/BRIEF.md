@@ -6,7 +6,7 @@ script that runs and builds the right part or assembly.
 
 ## The prompt
 
-`{PROMPT}` (inside the companion repository at `C:\Users\eamer\Documents\MechDesignFusionClaude\companion`).
+`{PROMPT}` (inside the companion repository).
 
 ## What you may read
 

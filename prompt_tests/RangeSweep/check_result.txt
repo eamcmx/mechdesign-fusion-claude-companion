@@ -8,30 +8,30 @@ Interference at 0 of the 71 states; 2 contacts made in motion: Stop disc / Buffe
 Closest approaches: Stop disc / Countersunk screw ISO 10642 M4x12 1.000 mm at pitch (24, 0); Stop disc / Countersunk screw ISO 10642 M4x12 1.000 mm at pitch (112, 0); Stop disc / Countersunk screw ISO 10642 M4x12 1.000 mm at pitch (-128, 0).
 Pairs: all 4656, across groups 2912, near at the four states 355, kept 2670, near in the sweep 121, changing 35, contacts 2 (GAP 10 mm, STEADY 0.05 mm); 0 parts left out.
 The machine: Wrist in detail: the AM8111 with its brake and the PLE040 at 15:1 drawn to their makers' figures, each motor's end -187.5 mm off the middle; the SNM022A-06 with its 44.5 mm flange; the collar and spacers S4 and S5 at 18 mm; the key 5 x 5 x 10.
-Results: C:\Users\eamer\Documents\MechDesignFusionClaude\companion\design_office\results\range_sweep.json
+Results: <companion>\design_office\results\range_sweep.json
 
 [RangeSweep 1.0 (2026-11-12)]
 RangeSweep failed:
 Traceback (most recent call last):
-  File "C:/Users/eamer/Documents/MechDesignFusionClaude/companion/prompt_tests/RangeSweep/RangeSweep.py", line 799, in notify
+  File "<companion>/prompt_tests/RangeSweep/RangeSweep.py", line 799, in notify
     ui.messageBox(build(machine), VERSION)
                   ~~~~~^^^^^^^^^
-  File "C:\Users/eamer/Documents/MechDesignFusionClaude/companion/tools\fusion_check.py", line 72, in build
+  File "<companion>/tools\fusion_check.py", line 72, in build
     r = built(*a, **k)
-  File "C:/Users/eamer/Documents/MechDesignFusionClaude/companion/prompt_tests/RangeSweep/RangeSweep.py", line 746, in build
+  File "<companion>/prompt_tests/RangeSweep/RangeSweep.py", line 746, in build
     msg, move, how, extra = _build(machine)
                             ~~~~~~^^^^^^^^^
-  File "C:/Users/eamer/Documents/MechDesignFusionClaude/companion/prompt_tests/RangeSweep/RangeSweep.py", line 499, in _build
+  File "<companion>/prompt_tests/RangeSweep/RangeSweep.py", line 499, in _build
     return (W.build(),) + _mover(W.pose, machine) + (None,)
             ~~~~~~~^^
-  File "C:\Users\eamer\Documents\MechDesignFusionClaude\companion\projects\robotic_wrist\WristDetail\WristDetail.py", line 212, in build
+  File "<companion>\projects\robotic_wrist\WristDetail\WristDetail.py", line 212, in build
     msg40 = WI.build(contact)
-  File "C:\Users\eamer\Documents\MechDesignFusionClaude\companion\projects\robotic_wrist\WristIntegration\WristIntegration.py", line 263, in build
+  File "<companion>\projects\robotic_wrist\WristIntegration\WristIntegration.py", line 263, in build
     msg39 = WD.build()
-  File "C:\Users\eamer\Documents\MechDesignFusionClaude\companion\projects\robotic_wrist\WristDifferential\WristDifferential.py", line 1019, in build
+  File "<companion>\projects\robotic_wrist\WristDifferential\WristDifferential.py", line 1019, in build
     app.documents.add(adsk.core.DocumentTypes.FusionDesignDocumentType)
     ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\Users/eamer/AppData/Local/Autodesk/webdeploy/production/39e8a3d5e919c70b05ef3ebfe9c6bfc8d9ee001e/Api/Python/packages\adsk\core.py", line 13946, in add
+  File "%LOCALAPPDATA%/Autodesk/webdeploy/production/39e8a3d5e919c70b05ef3ebfe9c6bfc8d9ee001e/Api/Python/packages\adsk\core.py", line 13946, in add
     return _core.Documents_add(self, *args)
            ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
 RuntimeError: 2 : InternalValidationError : doc
