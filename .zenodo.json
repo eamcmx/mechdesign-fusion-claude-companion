@@ -4,7 +4,8 @@
   "creators": [
     {
       "name": "Merchán-Cruz, Emmanuel A.",
-      "affiliation": "Transport and Telecommunication Institute"
+      "affiliation": "Transport and Telecommunication Institute",
+      "orcid": "0000-0003-3009-2586"
     }
   ],
   "description": "<p>The scripts, checks and results of the three-volume book <em>Mechanical Design in Autodesk Fusion with Claude</em> by Emmanuel A. Merchán-Cruz: Volume 1, <em>Machine Elements, Gears and Mechanisms</em>; Volume 2, <em>Machines and Robots</em>; Volume 3, <em>Detailed Design, Validation and Drawings</em>.</p><p>Every script in the book was written from the five-part prompt printed with it, run in Autodesk Fusion, and checked against numbers stated before the run. Each check runs its script the way a user does and measures what Fusion built; each control breaks one line of a prompt on purpose, and the matching check must then fail. The results are kept with the Fusion version and the date of the run.</p><p>The scripts, checks and tools are under the MIT licence; the text and figures of the book are not. Autodesk, Autodesk Fusion and Fusion are registered trademarks or trademarks of Autodesk, Inc. Claude and Anthropic are trademarks of Anthropic, PBC. This repository and the book are independent and not sponsored, endorsed or approved by Autodesk or Anthropic.</p>",
