@@ -1,5 +1,7 @@
 # Mechanical Design in Autodesk Fusion with Claude: companion repository
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24901328.svg)](https://doi.org/10.5281/zenodo.24901328)
+
 The scripts, checks and results of the book *Mechanical Design in Autodesk Fusion with Claude* by Emmanuel A.
 Merchán-Cruz. Every script in the book was written from the five-part prompt printed with it, run in Autodesk
 Fusion, and checked against numbers stated before the run.
@@ -103,6 +105,10 @@ script before you run it, and switch the server off when you are not using it.
 
 Results in the book were measured in Autodesk Fusion 2706.1.17 in November 2026. When Fusion changes, the checks are
 run again and any result that no longer holds is corrected here first.
+
+Each release is archived on Zenodo with a DOI of its own. To cite the repository, use
+[10.5281/zenodo.24901328](https://doi.org/10.5281/zenodo.24901328), which always leads to the latest release; the first,
+v1.0.0, is [10.5281/zenodo.24901329](https://doi.org/10.5281/zenodo.24901329).
 
 ## Licence
 
